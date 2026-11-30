@@ -6,7 +6,7 @@
 
 # 2026-11-30 — Simple Elevator Build (Inspiration from 2025-Reefscape)
 
-**Author(s): SK** · **Type:** New / Refinement of [link] · **Project:** Robot / Tool · **Prompt run by:** · **AI & model:** · **PR:** · **Status:** Drafting
+**Author(s): SK** · **Type:** New / Refinement of [link] · **Project:** Robot · **Prompt run by:** Mr. Z · **AI & model:** · **PR:** · **Status:** Drafting
 
 ## Challenge
 <!-- What problem, why it matters, who uses the result -->
@@ -47,6 +47,7 @@ Put Code into this repo: https://github.com/hackbots-3414/2027_Preseason
 ### Constraints
 <!-- Robot: WPILib / Phoenix 6 / best practices / IO layer / sim. Tool: platform, users, data, offline? -->
 - Create the entirety of the Elevator Subsystem through an IO Layer: Use this as a reference for structure and how to create it but DO NOT modify any of the files in here only use as a reference: https://github.com/hackbots-3414/2025_Reefscape/tree/main/ThriftyTest/src/main/java/frc/robot/subsystems/elevator
+Please replace the existing elevator subsystem on this branch.
 
 ### Components
 <!-- One line each: Role · Part · CAN ID / port · limits · notes -->
