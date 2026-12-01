@@ -1,3 +1,102 @@
+# AI Engineering Notebook — [2027]-[DM]
+
+<!-- How to use this notebook: see HOWTO-ai-engineering-notebook.md. Copy the entry below for each new challenge, and put the newest entry at the top. -->
+
+---
+
+# 2026-11-30 — Simple Elevator Build (Inspiration from 2025-Reefscape)
+
+**Author(s): SK** · **Type:** New / Refinement of [link] · **Project:** Robot / Tool · **Prompt run by:** · **AI & model:** · **PR:** · **Status:** Drafting
+
+## Challenge
+<!-- What problem, why it matters, who uses the result -->
+The challenge is to create an Elevator where 3 buttons should be able to allow the robot to move to the 3 different elevations or 4 stage elevators to go to 4 levels. Level 1 being the shortest, and level 3 or Level 4 being the highest.
+
+**Out of scope:**
+Do not affect any other Subsystems.
+
+## Prompt
+<!-- ✂️ Copy from here to "End of Prompt". The AI sees only this part. -->
+
+### Context
+<!-- What the AI can't guess: repo, existing files, design assumptions -->
+Put Code into this repo: https://github.com/hackbots-3414/2027_Preseason.
+
+ - Compatible with CTRE.
+ - 2 Kraken x60s for the Elevator.
+ - From this file use these as constants for how far the elevator needs to go ONLY use L1,L2,L3,L4 heights: https://github.com/hackbots-3414/2025_Reefscape/blob/main/ThriftyTest/src/main/java/frc/robot/subsystems/elevator/ElevatorState.java.
+ - Start a new folder in the project and name it the name of the project +"MADE BY AI( DJ )"
+
+
+### Behavior
+<!-- Steps, inputs → outputs, "when X, then Y", edge cases -->
+ - Use PS5 Controller: 
+ - When right upper bumper is pressed elevator inreases its height of 1
+ - When left upper bumper is pressed elevator decrease its height of 1
+
+### Acceptance Criteria
+<!-- Observable checks: normal behavior, failure modes, what must be visible on the dashboard -->
+ - We should be able to log both of the Motors being used for the elevator.
+ - Logging should be possible through Advantage Scope.
+ - Make possible through VSCODE 2026.
+ - On simulation once the buttons are pressed let us know what Level the elevator has been raised to (Elastic/Glass).
+
+
+### Constraints
+<!-- Robot: WPILib / Phoenix 6 / best practices / IO layer / sim. Tool: platform, users, data, offline? -->
+ - Create the entirety of the Elevator Subsystem through an IO Layer: Use this as a reference for structure and how to create it but DO NOT modify any of the files in here only use as a reference: https://github.com/hackbots-3414/2025_Reefscape/tree/main/ThriftyTest/src/main/java/frc/robot/subsystems/elevator.
+
+### Components
+<!-- One line each: Role · Part · CAN ID / port · limits · notes -->
+ - Look at our Elevator Constants: https://github.com/hackbots-3414/2025_Reefscape/blob/main/ThriftyTest/src/main/java/frc/robot/subsystems/elevator/ElevatorConstants.java.
+
+### Safety
+<!-- Current/soft limits, behavior when disabled or a sensor fails; no secrets or personal info -->
+ - Look for specefic battery Voltage, and make sure the Code is Power efficient so batter usage  is never below 7.
+ - If Brownout Level Less than 7 then Log it.
+ - If Motor becomes overwhelmed and starts to Heat up Log it.
+ - Shut down robot if it maks any sudden unexpected movements that is dangerous and log it.
+
+### How I Want the AI to Work
+<!-- Paste prompt-library/standard-ai-instructions.md here, plus any additions for this challenge -->
+
+Here are the Best practices for our Team: https://therekrab.github.io/frc-programming-reference/.
+Use Gradle to compile the code.
+
+**— End of Prompt —**
+
+## Validation Plan
+<!-- Write before you see any code -->
+- **How I'll test:** 
+- **My own checks (not given to the AI):** 
+- **What the AI couldn't verify:** <!-- fill in after it responds -->
+- **Comfort (1–5):** · **Would help me understand:** · **Explain-back with / date:** 
+
+## Outcome
+- **Prompt sent:** [chat link] · **Produced:** [PR / files] · **First try?** · **Follow-ups:** · **Time:** 
+- **Pluses:** 
+- **Deltas:** 
+- **AI mistakes caught:** 
+- **What I learned:** 
+- **Prompt lessons:** 
+
+## Mentor Review
+- **Reviewer / date:** · **Comments:** 
+
+
+
+
+
+
+----------------------------------------------------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------------------------------------------------
+
+
+
+
+
+
 # 2026-11-23 — Create initial robot project 
 
 **Author(s): DM** · **Type:** New · **Project:** Robot · **Prompt run by:** MrZ· **AI & model:** Opus 5.5 High· **PR:** · **Status:** Drafting
