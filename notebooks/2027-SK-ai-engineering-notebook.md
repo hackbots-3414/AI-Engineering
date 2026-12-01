@@ -77,12 +77,12 @@ Here are the Best practices for our Team: https://therekrab.github.io/frc-progra
 - **Prompt sent:** [chat link] · **Produced:** [PR / files] · **First try?** · **Follow-ups:** · **Time:** 
 - **Pluses:** 
 - **Deltas:** 
-- **AI mistakes caught:** 
+- **AI mistakes caught:** Claude identified we had a button conflict, but suggested bad remappings
 - **What I learned:** 
-- **Prompt lessons:** 
+- **Prompt lessons:** Good to ensure button mappings are accurate across subsystems
 
 ## Mentor Review
-- **Reviewer / date:** · **Comments:** 
+- **Reviewer / date:** MrZ / 11/30 · **Comments:** Claude caught a button mapping conflict.  We remapped: Got it. D-pad Down=L1, Left=L2, Right=L3, Up=L4. Face buttons stay on drivetrain. Let me build everything now.
 
 
 
