@@ -17,6 +17,7 @@ Don't affect, change, modify or impact our other subsytems without permission
 Code is located here: https://github.com/hackbots-3414/2027_Preseason.git
 
  - Should be compatable with CTRE
+ - Make a new folder within the project
 
 
 ### Behavior
@@ -40,7 +41,7 @@ In a PS5 controller:
 ### Constraints
 <!-- Robot: WPILib / Phoenix 6 / best practices / IO layer / sim. Tool: platform, users, data, offline? -->
 
-DO NOT EDIT ANY FILES, ESPECIALLY THE TUNER CONSTANTS FILE
+DO NOT EDIT ANY FILES without my permission, ESPECIALLY THE TUNER CONSTANTS FILE
 
 ### Components
 <!-- One line each: Role · Part · CAN ID / port · limits · notes -->
@@ -53,6 +54,8 @@ DO NOT EDIT ANY FILES, ESPECIALLY THE TUNER CONSTANTS FILE
 
 ### How I Want the AI to Work
 <!-- Paste prompt-library/standard-ai-instructions.md here, plus any additions for this challenge -->
+
+- 
 
 **— End of Prompt —**
 
