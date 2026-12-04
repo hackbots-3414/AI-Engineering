@@ -1,8 +1,81 @@
-# AI Engineering Notebook — [2027]-[SK]
+# AI Engineering Notebook — [2027]-[CB]
 
 <!-- How to use this notebook: see HOWTO-ai-engineering-notebook.md. Copy the entry below for each new challenge, and put the newest entry at the top. -->
 
 ---
+
+# YYYY-MM-DD — Challenge Short Name
+
+**Author(s):** · **Type:** New / Refinement of [link] · **Project:** Robot / Tool · **Prompt run by:** · **AI & model:** · **PR:** · **Status:** Drafting
+
+## Challenge
+To build a shooter subsystem that fires fuel.
+
+**Out of scope:**
+Do not focus on other subsystems, only work on the shooting ability
+
+## Prompt
+<!-- ✂️ Copy from here to "End of Prompt". The AI sees only this part. -->
+
+### Context
+Put the code in the repository: https://github.com/hackbots-3414/2027_preseason
+Use the README.md file in https://github.com/hackbots-3414/2027_Rebuilt to find the motor ids for the shooter
+The type of motor for the shooter motors are the Kraken X60 by Cross the Road Electronics
+Use WPILib Java Libraries
+Make compatible with 2026 VS Code
+Use Gradle for stimulating the robot code.
+Make code compatible with FRC Drivers Station and 2026 Elastic
+
+### Behavior
+<!-- Steps, inputs → outputs, "when X, then Y", edge cases -->
+Use a Playstation controller in controller spot 2
+On the controller, use L2 to start shooting and L1 to stop shooting
+To shoot, apply a voltage to both shoot motors at the same time.
+Check the voltage of the battery from the provided libraries.
+Scale the shooting speed based off of the robot battery.
+In SmartDashboard, allow the value of a number to be read and adjust the shooter speed from there.
+
+### Acceptance Criteria
+<!-- Observable checks: normal behavior, failure modes, what must be visible on the dashboard -->
+- We should be able to log the shooter target velocity, the actual shooter velocity, and the voltages for both of the shooting motors. The logging should be possible through Advantage Scope.
+- On Simulation through Gradle let us know what the shooting motors are doing (shooting or not shooting, use Elastic/Glass). 
+
+### Constraints
+- When robot is on, enabled, and actively shooting, the robot should be shooting.
+- When the robot is off, disabled, or disconnected, do not shoot at all.
+- Create the entirety of the Elevator Subsystem through an IO Layer: Use this as a reference for structure and how to create it but DO NOT modify any of the files in here only use as a reference: https://github.com/hackbots-3414/2026_Rebuilt/tree/main/CompBot/src/main/java/frc/robot/subsystems/shooter
+
+
+### Components
+<!-- One line each: Role · Part · CAN ID / port · limits · notes -->
+- 
+
+### Safety
+<!-- Current/soft limits, behavior when disabled or a sensor fails; no secrets or personal info -->
+
+### How I Want the AI to Work
+<!-- Paste prompt-library/standard-ai-instructions.md here, plus any additions for this challenge -->
+
+**— End of Prompt —**
+
+## Validation Plan
+<!-- Write before you see any code -->
+- **How I'll test:** 
+- **My own checks (not given to the AI):** 
+- **What the AI couldn't verify:** <!-- fill in after it responds -->
+- **Comfort (1–5):** · **Would help me understand:** · **Explain-back with / date:** 
+
+## Outcome
+- **Prompt sent:** [chat link] · **Produced:** [PR / files] · **First try?** · **Follow-ups:** · **Time:** 
+- **Pluses:** 
+- **Deltas:** 
+- **AI mistakes caught:** 
+- **What I learned:** 
+- **Prompt lessons:** 
+
+## Mentor Review
+- **Reviewer / date:** · **Comments:** 
+
 
 # 2026-11-30 — Simple Elevator Build (Inspiration from 2025-Reefscape)
 
