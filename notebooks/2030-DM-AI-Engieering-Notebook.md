@@ -4,6 +4,111 @@
 
 ---
 
+# 2026-11-30 — Simple Shooter Build (Inspiration from 2026-Rebuilt)
+
+**Author(s): DM** · **Type:** New / Refinement of [link] · **Project:** Robot / Tool · **Prompt run by:** · **AI & model:** · **PR:** · **Status:** Drafting
+
+## Challenge
+<!-- What problem, why it matters, who uses the result -->
+Create code that is effective and suitable for for the shooter subsystem of the team 3414's robot from FRC 2026 comeption, and be able to do constant shooting. We( as in the drivers ) should be able to control the speed of the fuel as it is shooting out. We should be able to control the whole subsystem and its actions with Smartdashboard.
+
+**Out of scope:**
+Do not affect any other Subsystems.
+
+## Prompt
+<!-- ✂️ Copy from here to "End of Prompt". The AI sees only this part. -->
+
+### Context
+<!-- What the AI can't guess: repo, existing files, design assumptions -->
+Put Code into this repo: https://github.com/hackbots-3414/2027_Preseason.
+
+ - 2 Kraken x60 motors are in the shooter subsystem
+ - Compatible with CTRE.
+ - Start a new folder in the project and name it the name of the project +"AI Shooter "
+ - From this file use these as Contants https://github.com/hackbots-3414/2026_Rebuilt/tree/main/CompBot/src/main/java/frc/robot/subsystems/shooter
+
+
+### Behavior
+<!-- Steps, inputs → outputs, "when X, then Y", edge cases -->
+ - Use PS5 Controller Mappings:
+     - When R2 is Pressed, Execute the Shoot fuction which will shoot the fuel.
+
+### Acceptance Criteria
+<!-- Observable checks: normal behavior, failure modes, what must be visible on the dashboard -->
+Put Code into this repo: https://github.com/hackbots-3414/2027_Preseason.
+
+ - Compatible with CTRE.
+ - Start a new folder in the project and name it the name of the project.
+ - Make possible through VSCode 2026.
+ - logging should be possible through Advantage Scope.
+ - log both motors being used for the shooter.
+
+
+### Constraints
+<!-- Robot: WPILib / Phoenix 6 / best practices / IO layer / sim. Tool: platform, users, data, offline? -->
+ - Create the entirety of the Shooter subsystem through an IO layer.
+ - Use this as a refrence : https://github.com/hackbots-3414/2026_Rebuilt/tree/main/CompBot/src/main/java/frc/robot/subsystems/shooter DO NOT MODIFY ANYTHING IN IT, only use as a refrence
+ - replace the existing shooter subsystem in this branch.
+ - We( as in the drivers ) should be able to control the speed of the fuel as it is shooting out.
+ - We should be able to control the whole subsystem and its actions with Smartdashboard.
+
+### Components
+<!-- One line each: Role · Part · CAN ID / port · limits · notes -->
+ - look at our shooter constants : https://github.com/hackbots-3414/2026_Rebuilt/tree/main/CompBot/src/main/java/frc/robot/subsystems/shooter/ShooterConstants.java
+
+### Safety
+<!-- Current/soft limits, behavior when disabled or a sensor fails; no secrets or personal info -->
+
+ - Look for specific battery Voltage, and make sure the Code is Power efficient so batter usage  is never below 7.
+ - If Brownout Level Less than 7 then Log it.
+ - If Motor becomes overwhelmed and starts to Heat up Log it.
+ - Shut down robot if it maks any sudden unexpected movements that is dangerous and log it.
+
+### How I Want the AI to Work
+<!-- Paste prompt-library/standard-ai-instructions.md here, plus any additions for this challenge -->
+
+Here are the Best practices for our Team: https://therekrab.github.io/frc-programming-reference/.
+Use Gradle to compile the code.
+
+**— End of Prompt —**
+
+## Validation Plan
+<!-- Write before you see any code -->
+- **How I'll test:** g
+- **My own checks (not given to the AI):** 
+- **What the AI couldn't verify:** <!-- fill in after it responds -->
+- **Comfort (1–5):** · **Would help me understand:** · **Explain-back with / date:** 
+
+## Outcome
+- **Prompt sent:** [chat link] · **Produced:** [PR / files] · **First try?** · **Follow-ups:** · **Time:** 
+- **Pluses:** 
+- **Deltas:** 
+- **AI mistakes caught:** 
+- **What I learned:** 
+- **Prompt lessons:** 
+
+## Mentor Review
+- **Reviewer / date:** · **Comments:** 
+
+
+
+
+
+----------------------------------------------------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------------------------------------------------
+
+
+
+
+
+
+# AI Engineering Notebook — [2027]-[DM]
+
+<!-- How to use this notebook: see HOWTO-ai-engineering-notebook.md. Copy the entry below for each new challenge, and put the newest entry at the top. -->
+
+---
+
 # 2026-11-30 — Simple Elevator Build (Inspiration from 2025-Reefscape)
 
 **Author(s): SK** · **Type:** New / Refinement of [link] · **Project:** Robot / Tool · **Prompt run by:** · **AI & model:** · **PR:** · **Status:** Drafting
@@ -185,6 +290,294 @@ In a PS5 controller:
 
 ## Outcome
 - **Prompt sent:** [chat link] · **Produced:** [PR / files] · **First try?** · **Follow-ups:** · **Time:** ~350 seconds
+- **Pluses:** 
+- **Deltas:** 
+- **AI mistakes caught:** 
+- **What I learned:** 
+- **Prompt lessons:** 
+
+## Mentor Review
+- **Reviewer / date:** · **Comments:** 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# AI Engineering Notebook — [2027]-[DM]
+
+<!-- How to use this notebook: see HOWTO-ai-engineering-notebook.md. Copy the entry below for each new challenge, and put the newest entry at the top. -->
+
+---
+
+# 2026-12-3 — Simple Shooter Build (Inspiration from 2025-Reefscape)
+
+**Author(s): DM** · **Type:** New / Refinement of [link] · **Project:** Robot / Tool · **Prompt run by:** · **AI & model:** · **PR:** · **Status:** Drafting
+
+## Challenge
+<!-- What problem, why it matters, who uses the result -->
+
+
+**Out of scope:**
+Do not affect any other Subsystems.
+
+## Prompt
+<!-- ✂️ Copy from here to "End of Prompt". The AI sees only this part. -->
+
+### Context
+<!-- What the AI can't guess: repo, existing files, design assumptions -->
+
+
+
+
+### Behavior
+<!-- Steps, inputs → outputs, "when X, then Y", edge cases -->
+
+
+### Acceptance Criteria
+<!-- Observable checks: normal behavior, failure modes, what must be visible on the dashboard -->
+ - 
+
+
+### Constraints
+<!-- Robot: WPILib / Phoenix 6 / best practices / IO layer / sim. Tool: platform, users, data, offline? -->
+
+
+### Components
+<!-- One line each: Role · Part · CAN ID / port · limits · notes -->
+
+### Safety
+<!-- Current/soft limits, behavior when disabled or a sensor fails; no secrets or personal info -->
+
+ - Look for specefic battery Voltage, and make sure the Code is Power efficient so batter usage  is never below 7.
+ - If Brownout Level Less than 7 then Log it.
+ - If Motor becomes overwhelmed and starts to Heat up Log it.
+ - Shut down robot if it maks any sudden unexpected movements that is dangerous and log it.
+
+### How I Want the AI to Work
+<!-- Paste prompt-library/standard-ai-instructions.md here, plus any additions for this challenge -->
+
+Here are the Best practices for our Team: https://therekrab.github.io/frc-programming-reference/.
+Use Gradle to compile the code.
+
+**— End of Prompt —**
+
+## Validation Plan
+<!-- Write before you see any code -->
+- **How I'll test:** 
+- **My own checks (not given to the AI):** 
+- **What the AI couldn't verify:** <!-- fill in after it responds -->
+- **Comfort (1–5):** · **Would help me understand:** · **Explain-back with / date:** 
+
+## Outcome
+- **Prompt sent:** [chat link] · **Produced:** [PR / files] · **First try?** · **Follow-ups:** · **Time:** 
 - **Pluses:** 
 - **Deltas:** 
 - **AI mistakes caught:** 
