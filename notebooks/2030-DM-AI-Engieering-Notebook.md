@@ -25,23 +25,25 @@ Put Code into this repo: https://github.com/hackbots-3414/2027_Preseason.
  - 2 Kraken x60 motors are in the shooter subsystem
  - Compatible with CTRE.
  - Start a new folder in the project and name it the name of the project +"AI Shooter "
- - From this file use these as Contants https://github.com/hackbots-3414/2026_Rebuilt/tree/main/CompBot/src/main/java/frc/robot/subsystems/shooter
+ - Use the files in this subdirectory sa a reference for  the desired structure. This is past code that is verified to work, so try to rely on integrating similar functions for the new repo. Do not implement tracking, simple set the motors to move in order to shoot balls. Don't just copy and paste the code. https://github.com/hackbots-3414/2026_Rebuilt/tree/main/CompBot/src/main/java/frc/robot/subsystems/shooter
 
 
 ### Behavior
 <!-- Steps, inputs → outputs, "when X, then Y", edge cases -->
  - Use PS5 Controller Mappings:
-     - When R2 is Pressed, Execute the Shoot fuction which will shoot the fuel.
+     - While R2 is Pressed, Execute the Shoot fuction which will shoot the fuel.
+ - Have a variety of variables that control the shooter behavior - anything that may need to be tuned should not be a plain, labelless value.
 
 ### Acceptance Criteria
 <!-- Observable checks: normal behavior, failure modes, what must be visible on the dashboard -->
 Put Code into this repo: https://github.com/hackbots-3414/2027_Preseason.
 
  - Compatible with CTRE.
- - Start a new folder in the project and name it the name of the project.
- - Make possible through VSCode 2026.
+ - Make possible through WPILib VSCode 2026.
  - logging should be possible through Advantage Scope.
  - log both motors being used for the shooter.
+ - We want some basic unit testing code that can be run in order to verify parts of the subsystem work. Also make sure the sim IO is properly set up for testing the subsystem in simulation.
+ - Properly and clearly comment the code. Do not do so excessilvey, but make sure it can be easily understood. Try to avoid excessive multi-line comments unless it is neccesary.
 
 
 ### Constraints
@@ -49,12 +51,12 @@ Put Code into this repo: https://github.com/hackbots-3414/2027_Preseason.
  - Create the entirety of the Shooter subsystem through an IO layer.
  - Use this as a refrence : https://github.com/hackbots-3414/2026_Rebuilt/tree/main/CompBot/src/main/java/frc/robot/subsystems/shooter DO NOT MODIFY ANYTHING IN IT, only use as a refrence
  - replace the existing shooter subsystem in this branch.
- - We( as in the drivers ) should be able to control the speed of the fuel as it is shooting out.
- - We should be able to control the whole subsystem and its actions with Smartdashboard.
+ - We should be able to control the speed of the fuel as it is shooting out, stored as a constant.
+ - We should be able to control the whole subsystem and its actions with Smartdashboard. We should be able to access certain values on SmartDashboard, as well as modify values for tuning.
 
 ### Components
 <!-- One line each: Role · Part · CAN ID / port · limits · notes -->
- - look at our shooter constants : https://github.com/hackbots-3414/2026_Rebuilt/tree/main/CompBot/src/main/java/frc/robot/subsystems/shooter/ShooterConstants.java
+ - look at our shooter constants for reference: https://github.com/hackbots-3414/2026_Rebuilt/tree/main/CompBot/src/main/java/frc/robot/subsystems/shooter/ShooterConstants.java
 
 ### Safety
 <!-- Current/soft limits, behavior when disabled or a sensor fails; no secrets or personal info -->
@@ -62,19 +64,18 @@ Put Code into this repo: https://github.com/hackbots-3414/2027_Preseason.
  - Look for specific battery Voltage, and make sure the Code is Power efficient so batter usage  is never below 7.
  - If Brownout Level Less than 7 then Log it.
  - If Motor becomes overwhelmed and starts to Heat up Log it.
- - Shut down robot if it maks any sudden unexpected movements that is dangerous and log it.
 
 ### How I Want the AI to Work
 <!-- Paste prompt-library/standard-ai-instructions.md here, plus any additions for this challenge -->
 
 Here are the Best practices for our Team: https://therekrab.github.io/frc-programming-reference/.
-Use Gradle to compile the code.
+Use Gradle to compile the code. If you cannot find out how to compile the code, ask the user for more instructions.
 
 **— End of Prompt —**
 
 ## Validation Plan
 <!-- Write before you see any code -->
-- **How I'll test:** g
+- **How I'll test:** Use unit tests provided by claude, test in sim gui, make sure controller bindings work
 - **My own checks (not given to the AI):** 
 - **What the AI couldn't verify:** <!-- fill in after it responds -->
 - **Comfort (1–5):** · **Would help me understand:** · **Explain-back with / date:** 
