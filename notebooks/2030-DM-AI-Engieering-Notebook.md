@@ -4,6 +4,94 @@
 
 ---
 
+# 2026-12-3 — Simple Shooter Build (Inspiration from 2025-Reefscape)
+
+**Author(s): DM** · **Type:** New / Refinement of [link] · **Project:** Robot / Tool · **Prompt run by:** · **AI & model:** · **PR:** · **Status:** Drafting
+
+## Challenge
+<!-- What problem, why it matters, who uses the result -->
+
+
+**Out of scope:**
+Do not affect any other Subsystems.
+
+## Prompt
+<!-- ✂️ Copy from here to "End of Prompt". The AI sees only this part. -->
+
+### Context
+<!-- What the AI can't guess: repo, existing files, design assumptions -->
+
+
+
+
+### Behavior
+<!-- Steps, inputs → outputs, "when X, then Y", edge cases -->
+
+
+### Acceptance Criteria
+<!-- Observable checks: normal behavior, failure modes, what must be visible on the dashboard -->
+ - 
+
+
+### Constraints
+<!-- Robot: WPILib / Phoenix 6 / best practices / IO layer / sim. Tool: platform, users, data, offline? -->
+
+
+### Components
+<!-- One line each: Role · Part · CAN ID / port · limits · notes -->
+
+### Safety
+<!-- Current/soft limits, behavior when disabled or a sensor fails; no secrets or personal info -->
+
+ - Look for specefic battery Voltage, and make sure the Code is Power efficient so batter usage  is never below 7.
+ - If Brownout Level Less than 7 then Log it.
+ - If Motor becomes overwhelmed and starts to Heat up Log it.
+
+### How I Want the AI to Work
+<!-- Paste prompt-library/standard-ai-instructions.md here, plus any additions for this challenge -->
+
+Here are the Best practices for our Team: https://therekrab.github.io/frc-programming-reference/.
+Use Gradle to compile the code.
+
+**— End of Prompt —**
+
+## Validation Plan
+<!-- Write before you see any code -->
+- **How I'll test:** 
+- **My own checks (not given to the AI):** 
+- **What the AI couldn't verify:** <!-- fill in after it responds -->
+- **Comfort (1–5):** · **Would help me understand:** · **Explain-back with / date:** 
+
+## Outcome
+- **Prompt sent:** [chat link] · **Produced:** [PR / files] · **First try?** · **Follow-ups:** · **Time:** 
+- **Pluses:** 
+- **Deltas:** 
+- **AI mistakes caught:** 
+- **What I learned:** 
+- **Prompt lessons:** 
+
+## Mentor Review
+- **Reviewer / date:** · **Comments:** 
+
+
+
+
+
+
+----------------------------------------------------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------------------------------------------------
+
+
+
+
+
+# AI Engineering Notebook — [2027]-[DM]
+
+<!-- How to use this notebook: see HOWTO-ai-engineering-notebook.md. Copy the entry below for each new challenge, and put the newest entry at the top. -->
+
+---
+
 # 2026-11-30 — Simple Shooter Build (Inspiration from 2026-Rebuilt)
 
 **Author(s): DM** · **Type:** New / Refinement of [link] · **Project:** Robot / Tool · **Prompt run by:** · **AI & model:** · **PR:** · **Status:** Drafting
@@ -81,7 +169,7 @@ Use Gradle to compile the code. If you cannot find out how to compile the code, 
 - **Comfort (1–5):** · **Would help me understand:** · **Explain-back with / date:** 
 
 ## Outcome
-- **Prompt sent:** [chat link] · **Produced:** [PR / files] · **First try?** · **Follow-ups:** · **Time:** 
+- **Prompt sent:** [chat link] · **Produced:** [PR / files] · **First try?** · **Follow-ups:** · **Time:** 868 seconds
 - **Pluses:** 
 - **Deltas:** 
 - **AI mistakes caught:** 
@@ -161,7 +249,6 @@ Put Code into this repo: https://github.com/hackbots-3414/2027_Preseason.
  - Look for specefic battery Voltage, and make sure the Code is Power efficient so batter usage  is never below 7.
  - If Brownout Level Less than 7 then Log it.
  - If Motor becomes overwhelmed and starts to Heat up Log it.
- - Shut down robot if it maks any sudden unexpected movements that is dangerous and log it.
 
 ### How I Want the AI to Work
 <!-- Paste prompt-library/standard-ai-instructions.md here, plus any additions for this challenge -->
@@ -269,7 +356,6 @@ In a PS5 controller:
 
  - Look for specific Battery Voltage, and make sure the Code is Power efficient thus giving better usage is never below 7
  - If Brownout level less than 7 log it
- - If any failure that is harmful to the robot or other humans around it IMMIDIEATELY STOP and log it
 
 ### How I Want the AI to Work
 <!-- Paste prompt-library/standard-ai-instructions.md here, plus any additions for this challenge -->
@@ -299,6 +385,16 @@ In a PS5 controller:
 
 ## Mentor Review
 - **Reviewer / date:** · **Comments:** 
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -560,7 +656,6 @@ Do not affect any other Subsystems.
  - Look for specefic battery Voltage, and make sure the Code is Power efficient so batter usage  is never below 7.
  - If Brownout Level Less than 7 then Log it.
  - If Motor becomes overwhelmed and starts to Heat up Log it.
- - Shut down robot if it maks any sudden unexpected movements that is dangerous and log it.
 
 ### How I Want the AI to Work
 <!-- Paste prompt-library/standard-ai-instructions.md here, plus any additions for this challenge -->
