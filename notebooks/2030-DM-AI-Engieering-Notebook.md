@@ -36,7 +36,7 @@ Put Code into this repo: https://github.com/hackbots-3414/2027_Preseason.
 
 ### Acceptance Criteria
 <!-- Observable checks: normal behavior, failure modes, what must be visible on the dashboard -->
-Put Code into this repo: https://github.com/hackbots-3414/2027_Preseason.
+Put Code into this branch on this repo: https://github.com/hackbots-3414/2027_Preseason/tree/Dheeraj-2.
 
  - Compatible with CTRE.
  - Make possible through WPILib VSCode 2026.
@@ -81,12 +81,25 @@ Use Gradle to compile the code. If you cannot find out how to compile the code, 
 - **Comfort (1–5):** · **Would help me understand:** · **Explain-back with / date:** 
 
 ## Outcome
-- **Prompt sent:** [chat link] · **Produced:** [PR / files] · **First try?** · **Follow-ups:** · **Time:** 
+- **Prompt sent:** [chat link] · **Produced:** Shooter subsystem · **First try?** Yes **Follow-ups:** No **Time:** 14 minutes, 28 seconds
 - **Pluses:** 
 - **Deltas:** 
 - **AI mistakes caught:** 
 - **What I learned:** 
 - **Prompt lessons:** 
+Prompt improvements for next time:
+
+Specify CAN IDs explicitly — The reference had IDs 53/54 for a different robot. Without your actual IDs, I had to guess (50/51). Add a Components entry like Shooter Motor 1 · TalonFX · CAN 20 · RIO bus.
+
+State motor mounting orientation — "2 Kraken x60 motors" doesn't say if they face the same direction or oppose each other. This directly determines MotorAlignmentValue.Aligned vs Opposed. One wrong line breaks the shooter.
+
+Clarify the reference's scope — The 2026 reference has a hood, tracking, and complex aiming. Saying "use it for structure, we only need the flywheel velocity part" would avoid ambiguity about how much to adapt vs. skip.
+
+Clarify "folder name" for Java projects — "Name the folder 2027_Preseason AI Shooter" conflicts with Java package-naming rules (spaces, leading digits). Specify whether you want a documentation folder at the project root, or a Java package (which needs a valid identifier like shooter).
+
+AdvantageScope logging depth — Your team references AdvantageScope, but AdvantageKit (the full structured logging framework) is different from plain SmartDashboard. If you want typed struct-logged signals in .wpilog, say "use AdvantageKit / AutoLog". If SmartDashboard + DataLogManager is sufficient, say that.
+
+**Add an "Ask Me" clause** when there is missing context or something is uncertain.  The rules for this need to be defined for the task.  Sometimes they will be straight-forward and we can allow for more assumptions and sometimes we want very specific things to be asked.
 
 ## Mentor Review
 - **Reviewer / date:** · **Comments:** 
