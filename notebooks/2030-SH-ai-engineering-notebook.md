@@ -15,7 +15,7 @@ Only work on the shooting ability for the robot.
 
 ### Context
 <!-- What the AI can't guess: repo, existing files, design assumptions -->
-Put the cod ein the repository: https://github.com/hackbots-3414/2027_preseason
+Put the code in the repository: https://github.com/hackbots-3414/2027_preseason
 Use the README.md file in https://github.com/hackbots-3414/2026_Rebuilt to find the motor ids for the Shooter
 The type of motor for the shooter motors are the Kraken x60 by Cross The Road Electronics 
 Use WPILib Java Libraries
@@ -29,7 +29,6 @@ Use a playstation controller in Slot 2 on the FRC drivers station
 On the controller, use L2 to start shooting, and L1 to stop shooting.
 To shoot, apply a voltage to both shoot motors at the same time. 
 Check the voltage of the battery from the provided libraries.
-Scale the shooting speed based off of the robot battery.
 In SmartDashboard, allow the value of a number to be read and adjust the shooter from there.
 
 ### Acceptance Criteria
@@ -46,20 +45,25 @@ In SmartDashboard, allow the value of a number to be read and adjust the shooter
 
 ### Components
 <!-- One line each: Role · Part · CAN ID / port · limits · notes -->
-- 
+- Look at our shooter constants: https://github.com/hackbots-3414/2026_Rebuilt/blob/main/CompBot/src/main/java/frc/robot/generate/TunerConstants.java
+- Look At Generated Tuner Contants: https://github.com/hackbots-3414/2027_Preseason/blob/main/src/main/java/frc/robot/generated/TunerConstants.java
 
 ### Safety
 <!-- Current/soft limits, behavior when disabled or a sensor fails; no secrets or personal info -->
+Look for specific atter voltage, and make sure the code is Power efficient so batter usage is never below 7
+If brownout Level less than 7 then log it
+If motor becomes ovrwhelmed and starts to Heat up Log it
 
 ### How I Want the AI to Work
 <!-- Paste prompt-library/standard-ai-instructions.md here, plus any additions for this challenge -->
+Here are the best practices for our Team: https://therekrab.github.io/frc-programming-refrence/
 
 **— End of Prompt —**
 
 ## Validation Plan
 <!-- Write before you see any code -->
-- **How I'll test:** 
-- **My own checks (not given to the AI):** 
+- **How I'll test:** We will test in a simulated enviornment and judge how it works.
+- **My own checks (not given to the AI):** Verify basic shooting functionality, verify smartdashboard connection and compatability, Verify proper logging.
 - **What the AI couldn't verify:** <!-- fill in after it responds -->
 - **Comfort (1–5):** · **Would help me understand:** · **Explain-back with / date:** 
 
@@ -129,7 +133,7 @@ In a PS5 controller:
 
 ### Components
 <!-- One line each: Role · Part · CAN ID / port · limits · notes -->
-- Look At Generated Tuner Contants: https://github.com/hackbots-3414/2027_Preseason/blob/main/src/main/java/frc/robot/generated/TunerConstants.java
+
 
 ### Safety
 <!-- Current/soft limits, behavior when disabled or a sensor fails; no secrets or personal info -->
@@ -138,6 +142,7 @@ In a PS5 controller:
 
 ### How I Want the AI to Work
 <!-- Paste prompt-library/standard-ai-instructions.md here, plus any additions for this challenge -->
+
 
 
 **— End of Prompt —**
