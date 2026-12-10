@@ -12,7 +12,7 @@
 To build a shooter subsystem that fires fuel.
 
 **Out of scope:**
-Do not focus on other subsystems, only work on the shooting ability
+Do not focus on other subsystems, only work on the shooting ability for the robot.
 
 ## Prompt
 <!-- ✂️ Copy from here to "End of Prompt". The AI sees only this part. -->
@@ -30,9 +30,6 @@ Make code compatible with FRC Drivers Station and 2026 Elastic
 <!-- Steps, inputs → outputs, "when X, then Y", edge cases -->
 Use a Playstation controller in controller spot 2
 On the controller, use L2 to start shooting and L1 to stop shooting
-To shoot, apply a voltage to both shoot motors at the same time.
-Check the voltage of the battery from the provided libraries.
-Scale the shooting speed based off of the robot battery.
 In SmartDashboard, allow the value of a number to be read and adjust the shooter speed from there.
 
 ### Acceptance Criteria
@@ -48,20 +45,27 @@ In SmartDashboard, allow the value of a number to be read and adjust the shooter
 
 ### Components
 <!-- One line each: Role · Part · CAN ID / port · limits · notes -->
-- 
+- Look at our shooter constants: https://github.com/hackbots-3414/2026_Rebuilt/blob/main/CompBot/src/main/java/frc/robot/subsystems/shooter/ShootConstants.java
+- Look at our generated tuner constants: https://github.com/hackbots-3414/2027_Preseason/blob/main/src/main/java/frc/robot/generated/TunerConstants.java
+
 
 ### Safety
 <!-- Current/soft limits, behavior when disabled or a sensor fails; no secrets or personal info -->
+Look for specific battery Voltage, and make sure the code is Power efficient so battery usage is never below
+If Brownout Level Less Than 7 then Log it
+If Motor becomes overwhelmed and starts to Heat up Log it
 
 ### How I Want the AI to Work
 <!-- Paste prompt-library/standard-ai-instructions.md here, plus any additions for this challenge -->
+Here are the best practices for our Team: https://therekrab.github.io/frc-programming-reference/
+
 
 **— End of Prompt —**
 
 ## Validation Plan
 <!-- Write before you see any code -->
-- **How I'll test:** 
-- **My own checks (not given to the AI):** 
+- **How I'll test:** We will test in a simulated environment and judge how it works.
+- **My own checks (not given to the AI):** Verify basic shooting functionality, verify smartdashboard connection and compatibility. Verify that logging happens properly. 
 - **What the AI couldn't verify:** <!-- fill in after it responds -->
 - **Comfort (1–5):** · **Would help me understand:** · **Explain-back with / date:** 
 
