@@ -46,7 +46,7 @@ In SmartDashboard, give us an adjustable variable to manually adjust the shooter
 <!-- Robot: WPILib / Phoenix 6 / best practices / IO layer / sim. Tool: platform, users, data, offline? -->
 - When robot is on, enabled, and actively shooting, the robot should be shooting.
 - When the robot is off, disabled, or disconnected, do not shoot at all.
-- Create the entirety of the Shooter Subsystem through an IO Layer: Use this as a reference for structure and how to create it but DO NOT modify any of the files in here only use as a reference: https://github.com/hackbots-3414/2026_Rebuilt/tree/main/CompBot/src/main/java/frc/robot/subsystems/shooter
+- Create the entirety of the Shooter Subsystem through an IO Layer: Use this as a reference for structure and how to create it but DO NOT modify any of the files in here and only use it as a reference: https://github.com/hackbots-3414/2026_Rebuilt/tree/main/CompBot/src/main/java/frc/robot/subsystems/shooter
 
 ### Components
 <!-- One line each: Role · Part · CAN ID / port · limits · notes -->
