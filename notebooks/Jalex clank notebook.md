@@ -6,7 +6,7 @@
 
 # 2026-12-03 — Challenge Short Name
 
-**Author(s):** James Micah Potter, Alexander Fitzpatrick Erickson, Baldi · **Type:** New Shooter Code · **Project:** Robot · **Prompt run by:** · **AI & model:** · **PR:** · **Status:** Drafting
+**Author(s):** James Micah Potter, Alexander Fitzpatrick Erickson · **Type:** New Shooter Code · **Project:** Robot · **Prompt run by:** · **AI & model:** · **PR:** · **Status:** Drafting
 
 ## Challenge
 <!-- What problem, why it matters, who uses the result -->
@@ -31,11 +31,9 @@ Make code compatible with 2026 FRC Drivers Station (https://docs.wpilib.org/en/s
 
 ### Behavior
 <!-- Steps, inputs → outputs, "when X, then Y", edge cases -->
-Use a Playstation controller in controller spot 2.
+Use a Playstation controller in controller slot 2.
 On the controller, use L2 to start shooting, and L1 to stop shooting.
 To shoot, apply a voltage to both shoot motors at the same time.
-Check the voltage of the battery from the provided libraries.
-Scale the shooting speed based off of the robot battery.
 In SmartDashboard, give us an adjustable variable to manually adjust the shooter velocity.
 
 ### Acceptance Criteria
@@ -52,20 +50,25 @@ In SmartDashboard, give us an adjustable variable to manually adjust the shooter
 
 ### Components
 <!-- One line each: Role · Part · CAN ID / port · limits · notes -->
-- 
+- Look at our shooter constants: https://github.com/hackbots-3414/2026_Rebuilt/blob/main/CompBot/src/main/java/frc/robot/subsystems/shooter/ShooterConstants.java
+- Look at our generated tuner constants: https://github.com/hackbots-3414/2027_Preseason/blob/main/src/main/java/frc/robot/generated/TunerConstants.java
 
 ### Safety
 <!-- Current/soft limits, behavior when disabled or a sensor fails; no secrets or personal info -->
+Look for specefic battery Voltage, and make sure the code is Power efficient so battery usage is never below 7
+If Brownout Level Less than 7 then Log it
+If Motor becomes overwhelmed and starts to Heat up Log it
 
 ### How I Want the AI to Work
 <!-- Paste prompt-library/standard-ai-instructions.md here, plus any additions for this challenge -->
+Here are the best practices for our Team: https://therekrab.github.io/frc-programming-reference/
 
 **— End of Prompt —**
 
 ## Validation Plan
 <!-- Write before you see any code -->
-- **How I'll test:** 
-- **My own checks (not given to the AI):** 
+- **How I'll test:** We will test in a simulated environment and judge how it works.
+- **My own checks (not given to the AI):** Verify basic shooting functionality, verify smartdashboard connection and compatibility, verify proper logging.
 - **What the AI couldn't verify:** <!-- fill in after it responds -->
 - **Comfort (1–5):** · **Would help me understand:** · **Explain-back with / date:** 
 
