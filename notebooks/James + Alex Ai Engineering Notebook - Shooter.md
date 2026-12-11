@@ -73,12 +73,51 @@ Here are the best practices for our Team: https://therekrab.github.io/frc-progra
 - **Comfort (1–5):** · **Would help me understand:** · **Explain-back with / date:** 
 
 ## Outcome
-- **Prompt sent:** [chat link] · **Produced:** [PR / files] · **First try?** · **Follow-ups:** · **Time:** 
+- **Prompt sent:** [chat link] · **Produced:** [PR / files] · **First try?** · **Follow-ups:** · **Time:** 35 minutes, with inspection of shooter motor placement
 - **Pluses:** 
 - **Deltas:** 
 - **AI mistakes caught:** 
 - **What I learned:** 
 - **Prompt lessons:** 
+
+Build is clean. Here's a summary of everything that was created and how to test it.
+
+What was built
+New files (subsystems/shooter/):
+
+File	Role
+ShooterConstants.java	CAN IDs (53/54), CANivore bus, 20 RPS default, PID gains, safety thresholds
+ShooterIO.java	Interface + ShooterIOInputs data class (velocity, voltage, temperature, current per motor)
+ShooterIOHardware.java	Real hardware: Phoenix 6 VelocityVoltage control, batch status signal refresh at 50 Hz
+ShooterIOSim.java	Simulation: instant velocity response so you can test control flow in Glass/Elastic
+Shooter.java	Subsystem: periodic() logging, brownout/overtemp warnings, shootCommand() / stopCommand()
+Modified files:
+
+RobotContainer.java — CommandPS4Controller on port 2; L2().onTrue(shoot), L1().onTrue(stop)
+Robot.java — DataLogManager.start() before RobotContainer construction
+How to test each acceptance criterion
+1. AdvantageScope logging (target velocity, actual velocity, voltages)
+Run ./gradlew simulateJava. All shooter telemetry is published to NetworkTables and auto-logged to a .wpilog file (in your ~/robot-logs/ folder or the path DataLogManager prints at startup). In AdvantageScope, open that file and look under /NT/SmartDashboard/Shooter/:
+
+Active Target (RPS) — what velocity was commanded this tick
+Motor1 Velocity (RPS) / Motor2 Velocity (RPS) — actual measured speed
+Motor1 Voltage (V) / Motor2 Voltage (V) — actual motor voltages
+2. Adjustable target velocity in SmartDashboard
+The entry Shooter/Target Velocity (RPS) is set to 20.0 at boot. Click it in SmartDashboard or Elastic and type a new value. It takes effect on the very next L2 press (or immediately if already shooting).
+
+3. Simulation state indicator (Elastic/Glass)
+Run ./gradlew simulateJava, open Glass or Elastic. Find the Shooter/Is Shooting boolean and Shooter/State string — they flip between IDLE and SHOOTING as you press L2/L1 on the simulated joystick.
+
+4. No shooting when disabled
+Press L2 in the sim while disabled — the shootCommand will not activate because RobotModeTriggers.disabled() runs stop() immediately, and WPILib won't schedule commands while disabled.
+
+5. Brownout / overtemperature warnings
+These appear in the Driver Station log and the .wpilog DataLog as [SHOOTER WARNING] lines. On real hardware, trigger a brownout or watch the DS log if a motor heats up. In sim, the temperature is hardcoded to 25 °C, so no warning fires.
+
+6. Gains need field tuning
+The first real-robot run should use the defaults (kS=0.3, kV=0.12, kP=0.5). Watch Motor1 Velocity (RPS) vs Active Target (RPS) in AdvantageScope and adjust kP in ShooterConstants.kMotorConfig until they track well.
+
+What I verified: compiles and builds cleanly. All control flow, logging, and safety code I cannot verify without hardware — that's on you to test on the robot.
 
 ## Mentor Review
 - **Reviewer / date:** · **Comments:** 
